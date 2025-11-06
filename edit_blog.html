@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Post Creator</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="navLogo">MyBlog</a>
+            <ul class="navLinks">
+                <li><a href="index.html" class="navLink">Blog</a></li>
+                <li><a href="about.html" class="navLink">EditBlog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Create a New Blog Post</h1>
+        <form action="" class="blogForm">
+            <div class="form-group">
+                <label for="blogName" class="formLabel">Enter blog name:</label>
+                <input type="text" name="blogName" id="blogName" required placeholder="ble.. ble.. ble..">
+            </div>
+
+            <div class="form-group">
+                <label for="blogContent" class="formLabel">Enter blog content:</label>
+                <textarea name="blogContent" id="blogContent" rows="10" required placeholder="bla.. bla.. bla.."></textarea>
+            </div>
+
+            <button type="button" class="bttnForm" id="submitPost" onclick="OnPublishPost()">
+                Publish Post
+            </button>
+        </form>
+    </div>
+</body>
+</html>

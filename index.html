@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Post Creator</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="script.js" defer></script>
+    <script>
+    window.onload = (event) => {
+        LoadPost();
+    };
+</script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="navLogo">MyBlog</a>
+            <ul class="navLinks">
+                <li><a href="index.html" class="navLink">Blog</a></li>
+                <li><a href="edit_blog.html" class="navLink">EditBlog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Blog post</h1>
+        
+        <div class="formGroup">
+            <p>Blog name:</h2>
+            <p class="blogRelatedContent" id="blogName"></p>
+        </div>
+
+        <div class="formGroup">
+            <p>Blog content:</h2>
+            <p class="blogRelatedContent" id="blogContent"></p>
+        </div>
+
+        <button type="button" class="bttnForm" id="submitPost" onclick="ClearPost()">
+            Clear Post
+        </button>
+        
+    </div>
+</body>
+
+</html>
